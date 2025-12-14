@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# Hi 👋, I'm Mohammed Kaif  <br><br>🚀 Full Stack Web Developer | MERN Stack | React | Node.js  <br>🎓 Computer Science Undergraduate  <br>💡 Passionate about building scalable web apps & AI-powered solutions  <br>## 👨‍💻 About Me  <br><br>- 🎓 Pursuing **Bachelor’s Degree in Computer Science (Full Stack Development)**<br>- 💻 Skilled in **MERN Stack (MongoDB, Express, React, Node.js)**<br>- 🤖 Built an AI-powered ChatGPT clone called **NovaChat**<br>- 📈 Actively preparing for **Junior / Internship Full Stack Developer roles** 🛠️ Tech Stack  <br><br>### Frontend  <br>- HTML5, CSS3, JavaScript (ES6+)  <br>- React.js, Bootstrap, Material UI  <br><br>### Backend  <br>- Node.js, Express.js  <br>- RESTful APIs  <br><br>### Database  <br>- MongoDB  <br>- MySQL  <br><br>### Tools & Platforms  <br>- Git & GitHub  <br>- Postman  <br>- Cloudinary  <br>- Vercel / Render  <br>## 🚀 Featured Project: NovaChat  <br><br>🧠 **NovaChat** is an AI-powered conversational web application inspired by ChatGPT.  <br>It provides real-time, intelligent responses using modern frontend and backend technologies.<br><br>### 🔹 Key Features  <br>- AI-powered real-time chat responses  <br>- Clean & responsive UI built with React  <br>- Secure backend API integration  <br>- Message history storage using local storage  <br>- Scalable and modular architecture  <br><br>### 🔹 Tech Used  <br>- React.js  <br>- Node.js & Express.js  <br>- OpenAI API  <br>- HTML, CSS, JavaScript  <br><br>🔗 **Project Repository:** https://github.com/your-username/novachat  <br>## 📌 Other Projects  <br><br>- 📊 **Zerodha Clone** – MERN stack trading platform UI  <br>- 🏠 **Airbnb Clone** – Full stack booking platform  <br>- 🎥 **Video Calling App** – WebRTC + Socket.io based real-time video calls  <br>⭐ If you like my projects, consider giving them a star!<br>## 🤝 Connect With Me  <br><br>- 💼 LinkedIn: https://www.linkedin.com/in/mohammedkaif02/<br>- 📧 Email: kaifbhati@58gmail.com  <br>- 🌐 GitHub: https://github.com/kaif227  <br><br><br><br><br>
 
-<!--
-**kaif227/kaif227** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/kaif227) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/mohammed Kaif) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr_kaifu_02) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mohammedkaif02/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@kaif) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Mohd kaif) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaifbhati58@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=kaif227&theme=synthwave&hide_border=true&include_all_commits=true&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=kaif227&theme=synthwave&hide_border=true)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=kaif227&theme=synthwave&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+
+---
+[![](https://visitcount.itsvg.in/api?id=kaif227&icon=2&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
